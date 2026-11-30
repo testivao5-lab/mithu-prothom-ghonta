@@ -1,0 +1,6 @@
+{
+  "status": "NOT_ALIGNED",
+  "method": null,
+  "warning": "No sentence timestamps have been measured. Do not estimate from text length.",
+  "sentences": []
+}

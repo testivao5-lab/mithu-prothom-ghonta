@@ -1,0 +1,302 @@
+{
+  "status": "UNTIMED_SOURCE_CUE_GROUPS",
+  "warning": "Groups may contain several speakers; split and verify against audio before driving mouths. Written essay text is not automatically in-scene dialogue.",
+  "groups": [
+    {
+      "sourceShot": "04",
+      "phraseGroup": "“আবার দেরি? বাড়িতে ঘড়ি নাই?”",
+      "sourceVisualSpeaker": "ক্লাসের স্যার",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "08",
+      "phraseGroup": "“একটা জিনিসের দাম দুইশ পঞ্চাশ টাকা… পাঁচটা কিনে দুই হাজার টাকা দিলে ফেরত কত পাইবা?”",
+      "sourceVisualSpeaker": "ক্লাসের স্যার",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "09",
+      "phraseGroup": "“সাতশ পঞ্চাশ টাকা।”",
+      "sourceVisualSpeaker": "মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "10",
+      "phraseGroup": "“কেমনে এত তাড়াতাড়ি?” / “দোকানে হিসাব করি স্যার।”",
+      "sourceVisualSpeaker": "প্রথমে স্যার, পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "15",
+      "phraseGroup": "“পোলাডারে পড়াইতে চাই…” / “পোলারে পড়তে দেন…” / “চেষ্টা তো করি আপা।”",
+      "sourceVisualSpeaker": "প্রথমে রেহানা খালা, পরে narrator-এর মা, শেষে রেহানা খালা",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "22",
+      "phraseGroup": "“এই মিঠু, এক কাপ লাল চা দে। আর আমারটা চিনি ছাড়া।”",
+      "sourceVisualSpeaker": "কাউন্টারের সামনে থাকা অর্ডারদাতা customer; মিঠু নয়",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "25",
+      "phraseGroup": "“তুই এত সকালে উঠিস, রাতে পড়িস কখন?”",
+      "sourceVisualSpeaker": "POV narrator; দৃশ্যে কোনো lip-sync নয়",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "26",
+      "phraseGroup": "“দোকান বন্ধ কইরা বাসায় যাই। আম্মারে হিসাব দেই। তারপর পড়ি।”",
+      "sourceVisualSpeaker": "মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "27",
+      "phraseGroup": "“তোর ঘুম পায় না?” / “ঘুম তো পায়। কিন্তু অংকের খাতা খুললে ঘুম একটু কম পায়।”",
+      "sourceVisualSpeaker": "প্রথমে POV narrator—lip-sync নয়; পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "30",
+      "phraseGroup": "“কি রে? লিখতেছিস না কেন?” / “লিখতেছি।”",
+      "sourceVisualSpeaker": "প্রথমে POV narrator—lip-sync নয়; পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "31",
+      "phraseGroup": "“আমি বড় হইয়া একটা দোকান করমু। দোকানটা এমন হইবো, আমার আম্মারে আর ভোর চারটায় উঠতে হইবো না।”",
+      "sourceVisualSpeaker": "মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "35",
+      "phraseGroup": "“মাথা আছে, কিন্তু মনোযোগ নাই… এভাবে চললে কিছু হইবো না। তোমার মায়েরে স্কুলে আইতে কইবা।”",
+      "sourceVisualSpeaker": "ক্লাসের স্যার",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "36",
+      "phraseGroup": "“মা তো সকালে আসতে পারবো না স্যার। দোকান থাকে।”",
+      "sourceVisualSpeaker": "মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "37",
+      "phraseGroup": "“পড়াশোনা করতে হইলে সময় বের করতে হয়।”",
+      "sourceVisualSpeaker": "ক্লাসের স্যার",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "45",
+      "phraseGroup": "“ওর ছোট বোনের জ্বর হইছে বাবা। আমি নিজেও দুইদিন ধইরা জ্বরে। দোকান বন্ধ রাখলে খামু কি?”",
+      "sourceVisualSpeaker": "রেহানা খালা",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "47",
+      "phraseGroup": "“ডাক্তার দেখাইছোস?” / “ওষুধ কিনছি। এখন ঠিক আছে।”",
+      "sourceVisualSpeaker": "প্রথমে POV narrator—lip-sync নয়; পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "48",
+      "phraseGroup": "“স্যার যেই অংক দিছিলেন, বাসায় বইসা করছি। তুই স্যাররে দিস।”",
+      "sourceVisualSpeaker": "মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "54",
+      "phraseGroup": "“আপনার ছেলে মেধাবী। কিন্তু নিয়মিত না হইলে ওর পড়াশোনার ক্ষতি হবে।”",
+      "sourceVisualSpeaker": "হেডস্যার",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "55",
+      "phraseGroup": "“মা হিসাবে আপনার দায়িত্ব আছে। পোলারে বুঝান।”",
+      "sourceVisualSpeaker": "দ্বিতীয় শিক্ষক",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "56–57",
+      "phraseGroup": "“স্যার, আমি ওরে বুঝাই… ভোরে আমি যদি দোকান না খুলি… দোকান না চললে ঘরে চাল আসে না… মিঠু না থাকলে আমারে একা দুইটা হাত দিয়া তিনজনের কাজ করতে হয়।”",
+      "sourceVisualSpeaker": "রেহানা খালা",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "58",
+      "phraseGroup": "“তাই বইলা পোলার ভবিষ্যৎ নষ্ট করবেন?” / “আমি কি নিজের হাতে নষ্ট করতেছি স্যার? আপনার কাছে কি এমন কোনো রাস্তা আছে…?”",
+      "sourceVisualSpeaker": "প্রথমে শিক্ষক, পরে রেহানা খালা",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "61",
+      "phraseGroup": "“স্যার, চিনি কম?”",
+      "sourceVisualSpeaker": "মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "62",
+      "phraseGroup": "“তুমি জানো আমি কম চিনি খাই?” / “আগেরবার আসছিলেন… পরে কইছিলেন এক চামচ দিতে।”",
+      "sourceVisualSpeaker": "প্রথমে স্যার, পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "63",
+      "phraseGroup": "“তুমি পড়তে চাও?” / “চাই স্যার।”",
+      "sourceVisualSpeaker": "প্রথমে স্যার, পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "64",
+      "phraseGroup": "“স্কুলে গেলে ভালো লাগে স্যার। কিন্তু আম্মারে একা ফালাইয়া আইতে মন চায় না।”",
+      "sourceVisualSpeaker": "মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "65",
+      "phraseGroup": "“তোমার আম্মারে আর একা দোকান চালাইতে হইবো না। এই ব্যবস্থা আমরা করতে পারি কি না দেখি।”",
+      "sourceVisualSpeaker": "স্যার",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "72",
+      "phraseGroup": "“মানুষের টাকা নিয়া দোকান চালাইতে পারমু না।”",
+      "sourceVisualSpeaker": "রেহানা খালা",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "73",
+      "phraseGroup": "“আপা, এইটা আপনারে সাহায্য করা না। দোকানের কাজের জন্য একজন মানুষ রাখতেছেন।”",
+      "sourceVisualSpeaker": "হাসেম চাচা",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "74",
+      "phraseGroup": "“তুই এখন স্কুলে যাইবি?” / “মন দিয়া পড়বি?” / “আম্মা, এবার আর অংকের খাতা বাদ যাইবো না।”",
+      "sourceVisualSpeaker": "প্রথমে রেহানা খালা, শেষে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "78",
+      "phraseGroup": "“আজকে এত আগে?” / “আজকে ঘণ্টা বাজার আগেই আইছি।”",
+      "sourceVisualSpeaker": "প্রথমে POV narrator—lip-sync নয়; পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "79–80",
+      "phraseGroup": "“মিঠু।” / “উপস্থিত স্যার।”",
+      "sourceVisualSpeaker": "প্রথমে স্যার, পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "81",
+      "phraseGroup": "“এখন কেমন?” / “ভালো স্যার।”",
+      "sourceVisualSpeaker": "প্রথমে স্যার, পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "84",
+      "phraseGroup": "“তোর আব্বা বেঁচে থাকলে অনেক খুশি হইতো রে।”",
+      "sourceVisualSpeaker": "রেহানা খালা",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "88",
+      "phraseGroup": "“এইবার কিনছিস?” / “হ। গত হাটবারে কিনছি।”",
+      "sourceVisualSpeaker": "প্রথমে POV narrator—lip-sync নয়; পরে মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "91",
+      "phraseGroup": "“আবার দেরি কেন?”",
+      "sourceVisualSpeaker": "স্যার",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "94",
+      "phraseGroup": "“স্যার, আগে জিজ্ঞাসা করেন, ওর সকালটা কেমন কাটে।”",
+      "sourceVisualSpeaker": "মিঠু",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    },
+    {
+      "sourceShot": "95",
+      "phraseGroup": "“কি হইছে বাবা?”",
+      "sourceVisualSpeaker": "স্যার",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "status": "SOURCE_MAP_REQUIRES_AUDIO_VERIFICATION"
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "status": "UNVERIFIED_MACHINE_TRANSCRIPT",
+  "method": {
+    "state": "transcribing",
+    "model": "Systran/faster-whisper-small",
+    "language": "bn",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 2,
+    "beam_size": 3,
+    "word_timestamps": true,
+    "method": "chunked Whisper ASR, NOT transcript forced alignment",
+    "verification": "UNVERIFIED_MACHINE_OUTPUT",
+    "started_at": 1796063504.3964458,
+    "chunk_seconds": 60,
+    "overlap_seconds": 4,
+    "previous_attempts": [
+      "small: PyAV metadata_errors incompatible; bypassed using soundfile",
+      "small full-duration: killed exit 137, likely memory limit"
+    ],
+    "limitations": [
+      "Chunk-boundary words may be incomplete, missing or duplicated.",
+      "No speaker diarization or actual listening verification.",
+      "Small model Bengali recognition may be inaccurate."
+    ],
+    "duration": 886.99,
+    "last_chunk_offset": 0.0,
+    "last_audio_end": 60.0,
+    "segments": 17
+  },
+  "audio_sha256": "e59eba178ac928c8ef67c944ea34c8cd94d6baeb60ca8c12848347c90102c42a",
+  "duration": 886.99,
+  "segments": [
+    {
+      "id": 0,
+      "chunk_offset": 0.0,
+      "start": 0.0,
+      "end": 18.16,
+      "text": " ಎ helium ಕೆ ಣಾ 1 ಕ್​ದು ಆ ಡ್​ಕ್​ೀ​​ الಯಾರ್",
+      "avg_logprob": -2.7479408798417495,
+      "no_speech_prob": 0.021524926647543907,
+      "compression_ratio": 1.4939271255060729,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.18,
+          "word": " ಎ",
+          "probability": 0.047780003398656845
+        },
+        {
+          "start": 0.18,
+          "end": 6.96,
+          "word": " helium",
+          "probability": 3.279180236859247e-05
+        },
+        {
+          "start": 6.96,
+          "end": 6.96,
+          "word": " ಕೆ",
+          "probability": 0.21088001877069473
+        },
+        {
+          "start": 6.96,
+          "end": 6.96,
+          "word": " ಣಾ",
+          "probability": 0.26475618296535686
+        },
+        {
+          "start": 6.96,
+          "end": 7.14,
+          "word": " 1",
+          "probability": 0.0003709719458129257
+        },
+        {
+          "start": 7.14,
+          "end": 8.16,
+          "word": " ಕ್​ದು",
+          "probability": 0.199272962519899
+        },
+        {
+          "start": 8.16,
+          "end": 8.48,
+          "word": " ಆ",
+          "probability": 0.3353690207004547
+        },
+        {
+          "start": 8.48,
+          "end": 8.92,
+          "word": " ಡ್​ಕ್​ೀ​​",
+          "probability": 0.21200815795666791
+        },
+        {
+          "start": 8.92,
+          "end": 18.16,
+          "word": " الಯಾರ್",
+          "probability": 0.2674497385874588
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "chunk_offset": 0.0,
+      "start": 18.16,
+      "end": 18.4,
+      "text": " ಷ except Participunt",
+      "avg_logprob": -2.7479408798417495,
+      "no_speech_prob": 0.021524926647543907,
+      "compression_ratio": 1.4939271255060729,
+      "words": [
+        {
+          "start": 18.16,
+          "end": 18.16,
+          "word": " ಷ",
+          "probability": 0.049831601325422525
+        },
+        {
+          "start": 18.16,
+          "end": 18.36,
+          "word": " except",
+          "probability": 1.7412892248103162e-06
+        },
+        {
+          "start": 18.36,
+          "end": 18.4,
+          "word": " Participunt",
+          "probability": 0.0001788760637282394
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "chunk_offset": 0.0,
+      "start": 18.4,
+      "end": 18.74,
+      "text": " ಸogens ಶ್ಕು ಬ್ಟಿಕ್ Devi",
+      "avg_logprob": -2.7479408798417495,
+      "no_speech_prob": 0.021524926647543907,
+      "compression_ratio": 1.4939271255060729,
+      "words": [
+        {
+          "start": 18.4,
+          "end": 18.4,
+          "word": " ಸogens",
+          "probability": 0.031965055925563014
+        },
+        {
+          "start": 18.4,
+          "end": 18.48,
+          "word": " ಶ್ಕು",
+          "probability": 0.20831330040735857
+        },
+        {
+          "start": 18.48,
+          "end": 18.74,
+          "word": " ಬ್ಟಿಕ್",
+          "probability": 0.35776884891092775
+        },
+        {
+          "start": 18.74,
+          "end": 18.74,
+          "word": " Devi",
+          "probability": 0.00010051453864434734
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "chunk_offset": 0.0,
+      "start": 21.0,
+      "end": 22.32,
+      "text": " ಸಕು ರೋಲಿ..!",
+      "avg_logprob": -2.7479408798417495,
+      "no_speech_prob": 0.021524926647543907,
+      "compression_ratio": 1.4939271255060729,
+      "words": [
+        {
+          "start": 21.0,
+          "end": 21.66,
+          "word": " ಸಕು",
+          "probability": 0.24302782925466695
+        },
+        {
+          "start": 21.66,
+          "end": 22.32,
+          "word": " ರೋಲಿ..!",
+          "probability": 0.3155718304786003
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "chunk_offset": 0.0,
+      "start": 24.9,
+      "end": 26.9,
+      "text": " ಎ ಟ ರ ಡಾ ಯಾನೋಕತೆ ಹತದಿ ಹಮಾನಬ� fucking",
+      "avg_logprob": -2.7479408798417495,
+      "no_speech_prob": 0.021524926647543907,
+      "compression_ratio": 1.4939271255060729,
+      "words": [
+        {
+          "start": 24.9,
+          "end": 25.56,
+          "word": " ಎ",
+          "probability": 0.34351861849427223
+        },
+        {
+          "start": 25.56,
+          "end": 25.56,
+          "word": " ಟ",
+          "probability": 0.13618401810526848
+        },
+        {
+          "start": 25.56,
+          "end": 25.7,
+          "word": " ರ",
+          "probability": 0.08164813742041588
+        },
+        {
+          "start": 25.7,
+          "end": 25.7,
+          "word": " ಡಾ",
+          "probability": 0.16555105894804
+        },
+        {
+          "start": 25.7,
+          "end": 26.6,
+          "word": " ಯಾನೋಕತೆ",
+          "probability": 0.29888219891914297
+        },
+        {
+          "start": 26.6,
+          "end": 26.6,
+          "word": " ಹತದಿ",
+          "probability": 0.2918989039026201
+        },
+        {
+          "start": 26.6,
+          "end": 26.9,
+          "word": " ಹಮಾನಬ�",
+          "probability": 0.32490481713532726
+        },
+        {
+          "start": 26.9,
+          "end": 26.9,
+          "word": " fucking",
+          "probability": 7.081499120431545e-07
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "chunk_offset": 0.0,
+      "start": 26.9,
+      "end": 28.26,
+      "text": " ಜಕ್ನ ಶುತ್ಕೆ ಸೇಸ್",
+      "avg_logprob": -2.7479408798417495,
+      "no_speech_prob": 0.021524926647543907,
+      "compression_ratio": 1.4939271255060729,
+      "words": [
+        {
+          "start": 26.9,
+          "end": 26.9,
+          "word": " ಜಕ್ನ",
+          "probability": 0.26206610830766813
+        },
+        {
+          "start": 26.9,
+          "end": 26.9,
+          "word": " ಶುತ್ಕೆ",
+          "probability": 0.26594712847674434
+        },
+        {
+          "start": 26.9,
+          "end": 28.26,
+          "word": " ಸೇಸ್",
+          "probability": 0.32955715166670935
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "chunk_offset": 0.0,
+      "start": 28.26,
+      "end": 29.44,
+      "text": " ವಪ ರ್ತೀ enschaft�ಭ ಁ�ೊುminist�",
+      "avg_logprob": -2.7479408798417495,
+      "no_speech_prob": 0.021524926647543907,
+      "compression_ratio": 1.4939271255060729,
+      "words": [
+        {
+          "start": 28.26,
+          "end": 28.34,
+          "word": " ವಪ",
+          "probability": 0.19682891061529517
+        },
+        {
+          "start": 28.34,
+          "end": 28.96,
+          "word": " ರ್ತೀ",
+          "probability": 0.20568172740084784
+        },
+        {
+          "start": 28.96,
+          "end": 29.3,
+          "word": " enschaft�ಭ",
+          "probability": 0.14796907655891117
+        },
+        {
+          "start": 29.3,
+          "end": 29.44,
+          "word": " ಁ�ೊುminist�",
+          "probability": 0.11249597548890922
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "chunk_offset": 0.0,
+      "start": 29.44,
+      "end": 32.28,
+      "text": " ता शार्टेर पकेटे अक नीन कलोम ताक तो",
+      "avg_logprob": -0.3873315472073025,
+      "no_speech_prob": 0.1542053520679474,
+      "compression_ratio": 2.2227272727272727,
+      "words": [
+        {
+          "start": 29.44,
+          "end": 30.1,
+          "word": " ता",
+          "probability": 0.3270834268381198
+        },
+        {
+          "start": 30.1,
+          "end": 30.6,
+          "word": " शार्टेर",
+          "probability": 0.6679676738050249
+        },
+        {
+          "start": 30.6,
+          "end": 30.92,
+          "word": " पकेटे",
+          "probability": 0.636529130595071
+        },
+        {
+          "start": 30.92,
+          "end": 31.0,
+          "word": " अक",
+          "probability": 0.5439423024654388
+        },
+        {
+          "start": 31.0,
+          "end": 31.38,
+          "word": " नीन",
+          "probability": 0.6674685776233673
+        },
+        {
+          "start": 31.38,
+          "end": 31.86,
+          "word": " कलोम",
+          "probability": 0.5799506902694702
+        },
+        {
+          "start": 31.86,
+          "end": 32.1,
+          "word": " ताक",
+          "probability": 0.4846983104944229
+        },
+        {
+          "start": 32.1,
+          "end": 32.28,
+          "word": " तो",
+          "probability": 0.8117179274559021
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "chunk_offset": 0.0,
+      "start": 32.28,
+      "end": 35.12,
+      "text": " पकेटे पाशे चोटो हलु दाग",
+      "avg_logprob": -0.3873315472073025,
+      "no_speech_prob": 0.1542053520679474,
+      "compression_ratio": 2.2227272727272727,
+      "words": [
+        {
+          "start": 32.28,
+          "end": 33.22,
+          "word": " पकेटे",
+          "probability": 0.9221360768590655
+        },
+        {
+          "start": 33.22,
+          "end": 33.52,
+          "word": " पाशे",
+          "probability": 0.6303241749604543
+        },
+        {
+          "start": 33.52,
+          "end": 34.4,
+          "word": " चोटो",
+          "probability": 0.6338295390208563
+        },
+        {
+          "start": 34.4,
+          "end": 34.72,
+          "word": " हलु",
+          "probability": 0.661196194589138
+        },
+        {
+          "start": 34.72,
+          "end": 35.12,
+          "word": " दाग",
+          "probability": 0.7386370301246643
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "chunk_offset": 0.0,
+      "start": 35.12,
+      "end": 37.22,
+      "text": " प्रथमे वाप्तम पुरान दाग",
+      "avg_logprob": -0.3873315472073025,
+      "no_speech_prob": 0.1542053520679474,
+      "compression_ratio": 2.2227272727272727,
+      "words": [
+        {
+          "start": 35.12,
+          "end": 36.28,
+          "word": " प्रथमे",
+          "probability": 0.6064601447433233
+        },
+        {
+          "start": 36.28,
+          "end": 36.52,
+          "word": " वाप्तम",
+          "probability": 0.5927734207361937
+        },
+        {
+          "start": 36.52,
+          "end": 36.96,
+          "word": " पुरान",
+          "probability": 0.7510358010019574
+        },
+        {
+          "start": 36.96,
+          "end": 37.22,
+          "word": " दाग",
+          "probability": 0.9067220330238343
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "chunk_offset": 0.0,
+      "start": 37.22,
+      "end": 38.56,
+      "text": " परे बुच्छी",
+      "avg_logprob": -0.3873315472073025,
+      "no_speech_prob": 0.1542053520679474,
+      "compression_ratio": 2.2227272727272727,
+      "words": [
+        {
+          "start": 37.22,
+          "end": 38.18,
+          "word": " परे",
+          "probability": 0.7782465517520905
+        },
+        {
+          "start": 38.18,
+          "end": 38.56,
+          "word": " बुच्छी",
+          "probability": 0.6733243763446808
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "chunk_offset": 0.0,
+      "start": 38.56,
+      "end": 39.84,
+      "text": " विटा चाहेर दाग",
+      "avg_logprob": -0.3873315472073025,
+      "no_speech_prob": 0.1542053520679474,
+      "compression_ratio": 2.2227272727272727,
+      "words": [
+        {
+          "start": 38.56,
+          "end": 39.2,
+          "word": " विटा",
+          "probability": 0.5721747279167175
+        },
+        {
+          "start": 39.2,
+          "end": 39.58,
+          "word": " चाहेर",
+          "probability": 0.7506425331036249
+        },
+        {
+          "start": 39.58,
+          "end": 39.84,
+          "word": " दाग",
+          "probability": 0.9183830618858337
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "chunk_offset": 0.0,
+      "start": 40.44,
+      "end": 42.2,
+      "text": " मिठू आमार पाशेर बेंचे बोष्तो",
+      "avg_logprob": -0.3873315472073025,
+      "no_speech_prob": 0.1542053520679474,
+      "compression_ratio": 2.2227272727272727,
+      "words": [
+        {
+          "start": 40.44,
+          "end": 40.9,
+          "word": " मिठू",
+          "probability": 0.5984385162591934
+        },
+        {
+          "start": 40.9,
+          "end": 41.16,
+          "word": " आमार",
+          "probability": 0.6616361975669861
+        },
+        {
+          "start": 41.16,
+          "end": 41.62,
+          "word": " पाशेर",
+          "probability": 0.7624056509562901
+        },
+        {
+          "start": 41.62,
+          "end": 41.86,
+          "word": " बेंचे",
+          "probability": 0.7058527895382473
+        },
+        {
+          "start": 41.86,
+          "end": 42.2,
+          "word": " बोष्तो",
+          "probability": 0.6808911804109812
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "chunk_offset": 0.0,
+      "start": 42.2,
+      "end": 44.48,
+      "text": " अंके कु भालो चिलो",
+      "avg_logprob": -0.3873315472073025,
+      "no_speech_prob": 0.1542053520679474,
+      "compression_ratio": 2.2227272727272727,
+      "words": [
+        {
+          "start": 42.2,
+          "end": 43.22,
+          "word": " अंके",
+          "probability": 0.7192922711372376
+        },
+        {
+          "start": 43.22,
+          "end": 43.36,
+          "word": " कु",
+          "probability": 0.610500564177831
+        },
+        {
+          "start": 43.36,
+          "end": 43.74,
+          "word": " भालो",
+          "probability": 0.8060182213783265
+        },
+        {
+          "start": 43.74,
+          "end": 44.48,
+          "word": " चिलो",
+          "probability": 0.8297524690628052
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "chunk_offset": 0.0,
+      "start": 44.48,
+      "end": 46.22,
+      "text": " सार बोड़े जे अंको कोट्तें",
+      "avg_logprob": -0.3873315472073025,
+      "no_speech_prob": 0.1542053520679474,
+      "compression_ratio": 2.2227272727272727,
+      "words": [
+        {
+          "start": 44.48,
+          "end": 44.98,
+          "word": " सार",
+          "probability": 0.7400027314821879
+        },
+        {
+          "start": 44.98,
+          "end": 45.34,
+          "word": " बोड़े",
+          "probability": 0.6755043007433414
+        },
+        {
+          "start": 45.34,
+          "end": 45.46,
+          "word": " जे",
+          "probability": 0.8335635463396708
+        },
+        {
+          "start": 45.46,
+          "end": 45.76,
+          "word": " अंको",
+          "probability": 0.8826102375984192
+        },
+        {
+          "start": 45.76,
+          "end": 46.22,
+          "word": " कोट्तें",
+          "probability": 0.5879747644066811
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "chunk_offset": 0.0,
+      "start": 46.22,
+      "end": 48.44,
+      "text": " కరాసింట్చిం కరిన్ద్లు.",
+      "avg_logprob": -1.2394834665788546,
+      "no_speech_prob": 0.039868783205747604,
+      "compression_ratio": 2.0303030303030303,
+      "words": [
+        {
+          "start": 46.22,
+          "end": 48.44,
+          "word": " కరాసింట్చిం",
+          "probability": 0.3652756936524225
+        },
+        {
+          "start": 48.44,
+          "end": 48.44,
+          "word": " కరిన్ద్లు.",
+          "probability": 0.4424998355343154
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "chunk_offset": 0.0,
+      "start": 49.32,
+      "end": 50.94,
+      "text": " చ్ నాందిగ్చిక్చింట్చిట్ం.",
+      "avg_logprob": -1.2394834665788546,
+      "no_speech_prob": 0.039868783205747604,
+      "compression_ratio": 2.0303030303030303,
+      "words": [
+        {
+          "start": 48.8,
+          "end": 49.5,
+          "word": " చ్",
+          "probability": 0.4511693350970745
+        },
+        {
+          "start": 49.5,
+          "end": 50.94,
+          "word": " నాందిగ్చిక్చింట్చిట్ం.",
+          "probability": 0.48365589441341716
+        }
+      ]
+    }
+  ]
+}

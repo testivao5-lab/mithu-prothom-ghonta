@@ -1,0 +1,1056 @@
+{
+  "status": "UNALIGNED_NOT_RENDER_READY",
+  "fps": 30,
+  "shots": [
+    {
+      "shotId": "SHOT_001",
+      "title": "স্কুলের সকালের প্রতিষ্ঠা",
+      "sourceAnchor": "“মিঠু প্রতিদিন স্কুলে দেরি করে আসতো। স্যার ভাবতো, পোলাটা অলস। অথচ স্কুলে আসার আগে সে প্রতিদিন ষাট কাপ চা বানাইতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_002",
+      "title": "হাজিরার খাতায় লাল “দেরি”",
+      "sourceAnchor": "“মিঠুর নামের পাশে প্রায় প্রতিদিন লাল কালি দিয়া লেখা থাকতো, দেরি।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_003",
+      "title": "সাড়ে নয়টা, কখনো দশটা",
+      "sourceAnchor": "“সকাল নয়টায় স্কুল শুরু। মিঠু আসতো সাড়ে নয়টায়। কখনো দশটায়।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_004",
+      "title": "স্যারের প্রশ্ন",
+      "sourceAnchor": "“স্যার ক্লাসে ঢুকলেই প্রশ্ন করতেন, আবার দেরি? বাড়িতে ঘড়ি নাই?”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_005",
+      "title": "নীরব মিঠু ও চায়ের দাগ",
+      "sourceAnchor": "“মিঠু মাথা নিচু করে দাঁড়াইতো… নীল কলম… ছোট্ট হলুদ দাগ… চায়ের দাগ।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_006",
+      "title": "পাশের বেঞ্চের মিঠু",
+      "sourceAnchor": "“মিঠু আমার পাশের বেঞ্চে বসতো। অংকে খুব ভালো ছিল।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_007",
+      "title": "বোর্ডের অংক একবার দেখেই বোঝা",
+      "sourceAnchor": "“স্যার বোর্ডে যে অংক করতেন, মিঠু একবার দেখলেই বুঝে যাইতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_008",
+      "title": "২৫০ × ৫, ২০০০ টাকা",
+      "sourceAnchor": "“একটা জিনিসের দাম দুইশ পঞ্চাশ টাকা… ফেরত কত পাইবা?”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_009",
+      "title": "খাতা না খুলেই উত্তর",
+      "sourceAnchor": "“মিঠু খাতা না খুলেই উত্তর দিল, সাতশ পঞ্চাশ টাকা।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_010",
+      "title": "“দোকানে হিসাব করি স্যার”",
+      "sourceAnchor": "“স্যার অবাক… মিঠু খালি হাসলো… দোকানে হিসাব করি স্যার।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_011",
+      "title": "পরিবারের পেছনের ঋণ",
+      "sourceAnchor": "“মিঠুর বাবা দুই বছর আগে মারা গেছেন। চিকিৎসার জন্য অনেক টাকা ধার করতে হইছিল।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_012",
+      "title": "বাসস্ট্যান্ডের পাশের দোকান",
+      "sourceAnchor": "“এখন তার মা রেহানা খালা বাসস্ট্যান্ডের পাশে একটা ছোট্ট চায়ের দোকান চালান।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_013",
+      "title": "টিনের চাল, বেঞ্চ, বয়াম, তিন কেটলি",
+      "sourceAnchor": "“টিনের চাল… কাঠের বেঞ্চ… কাচের বয়াম… তিনটা অ্যালুমিনিয়ামের কেটলি।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_014",
+      "title": "তিনজনের সংসার",
+      "sourceAnchor": "“মিঠু আর তার ছোট বোন মৌ। এই দুইটা মানুষ নিয়াই রেহানা খালার সংসার।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_015",
+      "title": "দুই মায়ের কথোপকথন",
+      "sourceAnchor": "“মিঠুর মা অনেকবার আমার আম্মারে কইছিলেন… আম্মা বলতো… রেহানা খালা হাসতেন…”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_016",
+      "title": "ভোর চারটার আগে ঘুম ভাঙা",
+      "sourceAnchor": "“মিঠু প্রতিদিন ভোর চারটায় ঘুম থেকে উঠতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_017",
+      "title": "পানি আনা ও কাপ ধোয়া",
+      "sourceAnchor": "“দোকানের পানি আনতো। কাপ ধুইতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_018",
+      "title": "চুলায় আগুন ধরানো",
+      "sourceAnchor": "“চুলায় আগুন ধরাইতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_019",
+      "title": "দুধ ফুটানো ও চা-পাতা মাপা",
+      "sourceAnchor": "“দুধ ফুটাইতো। চা-পাতা মাপতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_020",
+      "title": "বিস্কুট সাজানো ও দোকান খোলা",
+      "sourceAnchor": "“বিস্কুটের বয়াম সাজাইতো। প্রথম বাস ছাড়ার আগেই দোকানে ভিড় জমতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_021",
+      "title": "ড্রাইভার, হেলপার, ব্যবসায়ী, রিকশাওয়ালা",
+      "sourceAnchor": "“ড্রাইভার, হেলপার, বাজারের ব্যবসায়ী, রিকশাওয়ালা। সবাই মিঠুরে নামে চিনতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_022",
+      "title": "চায়ের অর্ডার, সঠিক চিনি",
+      "sourceAnchor": "“এই মিঠু, এক কাপ লাল চা দে। আর আমারটা চিনি ছাড়া।” / “মিঠু কারো চায়ে চিনি বেশি দিত না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_023",
+      "title": "বাকির হিসাব",
+      "sourceAnchor": "“কারো বাকিও ভুলতো না। একটা পুরান খাতায় সবার হিসাব লিখে রাখতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_024",
+      "title": "সাড়ে আটটায় গুছিয়ে স্কুলের পথে",
+      "sourceAnchor": "“সকাল সাড়ে আটটার দিকে দোকান গুছাইয়া বইয়ের ব্যাগটা কাঁধে নিত। তারপর দৌড়। স্কুলের গেট পার হইতে হইতেই নয়টা বেজে যাইতো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_025",
+      "title": "কখন পড়িস?",
+      "sourceAnchor": "“একদিন আমি জিজ্ঞাসা করলাম, তুই এত সকালে উঠিস, রাতে পড়িস কখন?”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_026",
+      "title": "দোকান বন্ধ, মাকে হিসাব, তারপর পড়া",
+      "sourceAnchor": "“দোকান বন্ধ কইরা বাসায় যাই। আম্মারে হিসাব দেই। তারপর পড়ি।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_027",
+      "title": "ঘুম পায়, অংক খুললে কমে",
+      "sourceAnchor": "“তোর ঘুম পায় না? … ঘুম তো পায়। কিন্তু অংকের খাতা খুললে ঘুম একটু কম পায়।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_028",
+      "title": "“আমার জীবনের লক্ষ্য” রচনা",
+      "sourceAnchor": "“একদিন ক্লাসে বাংলা রচনা লিখতে দিলেন, আমার জীবনের লক্ষ্য।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_029",
+      "title": "অন্যদের বড় পেশার স্বপ্ন",
+      "sourceAnchor": "“আমি লিখলাম, বড় হয়ে ইঞ্জিনিয়ার হমু… কেউ ডাক্তার, কেউ পুলিশ, কেউ পাইলট।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_030",
+      "title": "মিঠুর কলম থেমে যায়",
+      "sourceAnchor": "“মিঠু অনেকক্ষণ কলম ধইরা বইসা রইলো… কি রে? লিখতেছিস না কেন? কইলো, লিখতেছি।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_031",
+      "title": "দোকান, কিন্তু মায়ের জন্য",
+      "sourceAnchor": "“আমি বড় হইয়া একটা দোকান করমু। দোকানটা এমন হইবো, আমার আম্মারে আর ভোর চারটায় উঠতে হইবো না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_032",
+      "title": "narrator-এর ভুল হাসি, উপলব্ধি না হওয়া",
+      "sourceAnchor": "“রচনাটা পড়ে আমার হাসি পাইছিল… তখন বুঝি নাই, কারো কারো কাছে মায়ের আরেকটু ঘুমানোও অনেক বড় স্বপ্ন।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_033",
+      "title": "অংকে ৯২, মোট ফল নিচে",
+      "sourceAnchor": "“ক্লাস সিক্সের অর্ধবার্ষিক পরীক্ষায় মিঠু অংকে বিরানব্বই পাইলো… কিন্তু মোট ফলাফলে অনেক নিচে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_034",
+      "title": "মিস হওয়া বাংলা ও বিজ্ঞান পরীক্ষা",
+      "sourceAnchor": "“বাংলার দুইটা পরীক্ষা দিতে পারে নাই। বিজ্ঞানের একটা পরীক্ষাও মিস হইছিল।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_035",
+      "title": "স্যারের অভিযোগ",
+      "sourceAnchor": "“স্যার ওরে ডাইকা কইলেন, মাথা আছে, কিন্তু মনোযোগ নাই… তোমার মায়েরে স্কুলে আইতে কইবা।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_036",
+      "title": "“মা তো সকালে আসতে পারবো না”",
+      "sourceAnchor": "“মা তো সকালে আসতে পারবো না স্যার। দোকান থাকে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_037",
+      "title": "“সময় বের করতে হয়”",
+      "sourceAnchor": "“পড়াশোনা করতে হইলে সময় বের করতে হয়।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_038",
+      "title": "স্কুল থেকে বাজারে, ট্রে হাতে",
+      "sourceAnchor": "“সেইদিন মিঠু আমার লগে বাড়ি যায় নাই… একটা বাস থামছে। মিঠু দৌড়াইয়া গিয়া চায়ের ট্রে হাতে নিল।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_039",
+      "title": "“আরেকটা স্কুল” visual metaphor",
+      "sourceAnchor": "“ওর স্কুলের পরেও আরেকটা স্কুল আছে… বইয়ের বদলে কেটলি… পরীক্ষার বদলে মানুষের তাড়া।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_040",
+      "title": "বৃষ্টির সকাল",
+      "sourceAnchor": "“সেদিন সকাল থেইকা বৃষ্টি। আকাশ অন্ধকার। স্কুলের মাঠে পানি জমছে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_041",
+      "title": "খালি বেঞ্চ, ১০টা, ১১টা",
+      "sourceAnchor": "“ক্লাস শুরু হইয়া গেল। মিঠু আসলো না। দশটা বাজলো। তারপর এগারোটা। তাও আসলো না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_042",
+      "title": "পরের দিনও নেই, তার পরের দিনও নেই",
+      "sourceAnchor": "“পরের দিনও না। তার পরের দিনও না। স্যার হাজিরার খাতা বন্ধ করার সময় বললেন, মিঠু মনে হয় পড়াশোনা ছেড়েই দিছে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_043",
+      "title": "স্কুল ছুটির পর বাসস্ট্যান্ডে যাওয়া",
+      "sourceAnchor": "“কথাটা শুনে আমার খারাপ লাগলো। স্কুল ছুটির পর সোজা বাসস্ট্যান্ডে গেলাম।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_044",
+      "title": "দোকানে রেহানা খালা ও মিঠু",
+      "sourceAnchor": "“দোকানে গিয়া দেখি রেহানা খালা চুলার পাশে বসা। চোখ লাল। মিঠু কেটলিতে পানি ঢালতেছে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_045",
+      "title": "মৌয়ের জ্বর, মায়ের জ্বর",
+      "sourceAnchor": "“ওর ছোট বোনের জ্বর হইছে বাবা। আমি নিজেও দুইদিন ধইরা জ্বরে। দোকান বন্ধ রাখলে খামু কি?”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_046",
+      "title": "ডান হাতের দুই আঙুলে ফোসকা",
+      "sourceAnchor": "“ওর ডান হাতের দুইটা আঙুলে ফোসকা। গরম কেটলি ধরতে গিয়া পুড়ছে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_047",
+      "title": "ওষুধ কিনেছি, এখন ঠিক আছে",
+      "sourceAnchor": "“ডাক্তার দেখাইছোস? … ওষুধ কিনছি। এখন ঠিক আছে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_048",
+      "title": "অংকের খাতা এগিয়ে দেওয়া",
+      "sourceAnchor": "“তারপর নিচের তাক থেইকা একটা খাতা বাইর করলো… স্যার যেই অংক দিছিলেন, বাসায় বইসা করছি।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_049",
+      "title": "সব অংক করা, একটাও বাদ নয়",
+      "sourceAnchor": "“খাতার ভিতরে অংকের সব সমাধান। আগের সপ্তাহের ক্লাসের অংকও করা। একটাও বাদ নাই।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_050",
+      "title": "হিসাবের শেষ পাতার ঋণ ও স্যান্ডেল",
+      "sourceAnchor": "“হাসপাতালের বাকি ছয় হাজার পাঁচশ টাকা… দোকানের মাল এক হাজার আটশ টাকা… মৌয়ের ওষুধ দুইশ বিশ টাকা… আম্মার জন্য নতুন স্যান্ডেল একশ পঞ্চাশ টাকা।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_051",
+      "title": "খাতা হাতে ভারী হয়ে ওঠা",
+      "sourceAnchor": "“সেইদিন দোকান থেইকা ফিরার সময় আমার হাতের খাতাটা ভারী লাগতেছিল।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_052",
+      "title": "অভিভাবক সভার room geography",
+      "sourceAnchor": "“পরের সোমবার স্কুলে অভিভাবক সভা আছিল। রেহানা খালারে ডাকা হইলো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_053",
+      "title": "হাতে চায়ের গন্ধ, মায়ের নীরবতা",
+      "sourceAnchor": "“তিনি সকালবেলা আসতে পারলেন না। দুপুরে দোকান বন্ধ কইরা এলেন। হাতে তখনো চায়ের গন্ধ।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_054",
+      "title": "শিক্ষকরা নিয়মিত উপস্থিতির কথা বলেন",
+      "sourceAnchor": "“হেডস্যার প্রথমেই কইলেন, আপনার ছেলে মেধাবী। কিন্তু নিয়মিত না হইলে ওর পড়াশোনার ক্ষতি হবে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_055",
+      "title": "“মা হিসাবে আপনার দায়িত্ব”",
+      "sourceAnchor": "“আরেকজন শিক্ষক কইলেন, মা হিসাবে আপনার দায়িত্ব আছে। পোলারে বুঝান।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_056",
+      "title": "দোকান না খুললে ঘরে চাল আসে না",
+      "sourceAnchor": "“আমি ওরে বুঝাই… ভোরে আমি যদি দোকান না খুলি, বাজারের মানুষ অন্য দোকানে চা খায়। দোকান না চললে ঘরে চাল আসে না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_057",
+      "title": "“দুইটা হাত দিয়া তিনজনের কাজ”",
+      "sourceAnchor": "“মিঠু না থাকলে আমারে একা দুইটা হাত দিয়া তিনজনের কাজ করতে হয়।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_058",
+      "title": "প্রশ্নের ভারে room নীরব",
+      "sourceAnchor": "“আপনার কাছে কি এমন কোনো রাস্তা আছে… ওর পেটের ভাতও আসবো, পড়াও হইবো? ঘরে কেউ কথা কইলো না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_059",
+      "title": "হেডস্যারের চশমা খুলে রাখা",
+      "sourceAnchor": "“হেডস্যার চশমা খুলে টেবিলে রাখলেন… কথাটা স্কুলের দেয়ালের ভিতরে আটকা পইড়া রইল।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_060",
+      "title": "স্কুলের পর দোকানে স্যার",
+      "sourceAnchor": "“দুইদিন পর আমি আর স্যার স্কুল ছুটির পর মিঠুর দোকানে গেলাম।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_061",
+      "title": "এক কাপ চা, স্যারের পছন্দ",
+      "sourceAnchor": "“স্যার দোকানের বেঞ্চে বসে এক কাপ চা অর্ডার করলেন। মিঠু চা বানাইতে বানাইতে কইলো, স্যার, চিনি কম?”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_062",
+      "title": "দুই চামচ থেকে এক চামচ",
+      "sourceAnchor": "“তুমি জানো আমি কম চিনি খাই?… আগেরবার আসছিলেন। তখন দুই চামচ চিনি দিছিলাম। পরে কইছিলেন এক চামচ দিতে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_063",
+      "title": "“তুমি পড়তে চাও?”",
+      "sourceAnchor": "“স্যার কাপটা হাতে নিলেন… তুমি পড়তে চাও? মিঠু কইলো, চাই স্যার।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_064",
+      "title": "স্কুল ভালো লাগে, মাকে একা রেখে আসতে মন চায় না",
+      "sourceAnchor": "“স্কুলে গেলে ভালো লাগে স্যার। কিন্তু আম্মারে একা ফালাইয়া আইতে মন চায় না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_065",
+      "title": "স্যারের প্রতিশ্রুতির প্রথম ইঙ্গিত",
+      "sourceAnchor": "“তোমার আম্মারে আর একা দোকান চালাইতে হইবো না। এই ব্যবস্থা আমরা করতে পারি কি না দেখি।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_066",
+      "title": "শুক্রবারের ছোট বৈঠক",
+      "sourceAnchor": "“পরের শুক্রবার স্কুলে আবার কয়েকজন অভিভাবক আর বাজারের লোকজন এক জায়গায় বসল।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_067",
+      "title": "নাঈমের কাজের সুযোগ",
+      "sourceAnchor": "“হাসেম চাচার মুদি দোকানের পাশে নাঈম নামে এক যুবক কাজ খুঁজতেছিল… সে সকালবেলা দোকানে সাহায্য করতে রাজি হইলো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_068",
+      "title": "ভোর ৪টা থেকে ৮:৩০: দায়িত্বের সময় ভাগ",
+      "sourceAnchor": "“ঠিক হইলো, নাঈম ভোর চারটা থেইকা সকাল সাড়ে আটটা পর্যন্ত… রেহানা খালা আগের রাতেই… গুছাইয়া রাখবেন।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_069",
+      "title": "মজুরি ও হিসাবের স্বচ্ছতা",
+      "sourceAnchor": "“নাঈম নির্দিষ্ট মজুরি পাইবো। প্রথম মাসের মজুরি… আগাম দিলেন। পরের মাস থেইকা দোকানের আয় থেকে নাঈমের মজুরি দেওয়ার হিসাব রাখা হইলো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_070",
+      "title": "স্কুলের বই, খাতা, পোশাক",
+      "sourceAnchor": "“হেডস্যার স্কুলের পক্ষ থেইকা মিঠুর নতুন বই, খাতা আর স্কুলের পোশাকের ব্যবস্থা করলেন।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_071",
+      "title": "“কেউ কারো হাতে শুধু দান তুলে দিল না”",
+      "sourceAnchor": "“কেউ কারো হাতে শুধু দান তুলে দিল না। সবাই মিলে একটা ব্যবস্থা করলো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_072",
+      "title": "রেহানা খালার দ্বিধা",
+      "sourceAnchor": "“রেহানা খালা প্রথমে রাজি হইলেন না। কইলেন, মানুষের টাকা নিয়া দোকান চালাইতে পারমু না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_073",
+      "title": "“কাজের জন্য মানুষ রাখতেছেন”",
+      "sourceAnchor": "“হাসেম চাচা কইলেন… এইটা আপনারে সাহায্য করা না। দোকানের কাজের জন্য একজন মানুষ রাখতেছেন।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_074",
+      "title": "মা ছেলেকে জিজ্ঞেস করেন",
+      "sourceAnchor": "“তুই এখন স্কুলে যাইবি? … মন দিয়া পড়বি? … আম্মা, এবার আর অংকের খাতা বাদ যাইবো না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_075",
+      "title": "সকাল ৮:৫৫, gate পুরো খোলেনি",
+      "sourceAnchor": "“পরের সোমবার সকাল আটটা পঞ্চান্ন। স্কুলের গেট এখনো পুরাপুরি খোলে নাই।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_076",
+      "title": "ব্যাগ, পরিষ্কার সাদা শার্ট, পুরোনো জুতা",
+      "sourceAnchor": "“মিঠু আসতেছে। কাঁধে ব্যাগ। গায়ে পরিষ্কার সাদা শার্ট। পায়ে পুরান জুতা, কিন্তু ফিতা বাঁধা।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_077",
+      "title": "হাতে কেটলি নেই, ট্রে নেই",
+      "sourceAnchor": "“হাতে কোনো কেটলি নাই। চায়ের ট্রে নাই। খুচরা টাকার ব্যাগ নাই। শুধু একটা বই আর জ্যামিতি বক্স।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_078",
+      "title": "“আজকে ঘণ্টা বাজার আগেই আইছি”",
+      "sourceAnchor": "“আমি দৌড়াইয়া গিয়া কইলাম, আজকে এত আগে? মিঠু হাসলো… আজকে ঘণ্টা বাজার আগেই আইছি।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_079",
+      "title": "উপস্থিতির নাম ডাকা",
+      "sourceAnchor": "“সেইদিন স্যার হাজিরার খাতা খুললেন। নাম ডাকতে ডাকতে মিঠুর নাম আসলো। মিঠু।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_080",
+      "title": "“উপস্থিত স্যার” এবং কালো কালি",
+      "sourceAnchor": "“উপস্থিত স্যার। স্যার খাতায় লাল কালি দিলেন না। কালো কালিতে লিখলেন, উপস্থিত।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_081",
+      "title": "ফোসকার দাগ দেখে স্যারের প্রশ্ন",
+      "sourceAnchor": "“স্যার মিঠুর হাতের ফোসকার দাগ দেখলেন… এখন কেমন?”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_082",
+      "title": "কয়েক মাস পর: সব পরীক্ষা দেওয়া",
+      "sourceAnchor": "“কয়েক মাস পর মিঠুর ফলাফল আগের চেয়ে ভালো হইলো। অংকে এবার ছিয়ানব্বই। প্রথম হয় নাই। তৃতীয় হইছে। কিন্তু এবার সব পরীক্ষায় বসছে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_083",
+      "title": "রেহানা খালা ফলাফল দেখেন",
+      "sourceAnchor": "“রেহানা খালা স্কুলে আইসা ফলাফল দেখলেন। কাগজটা হাতে নিয়া অনেকক্ষণ তাকাইয়া রইলেন।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_084",
+      "title": "বাবার কথা, মায়ের হাত",
+      "sourceAnchor": "“তোর আব্বা বেঁচে থাকলে অনেক খুশি হইতো রে। মিঠু কিছু কইলো না। খালি মায়ের হাতটা ধরলো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_085",
+      "title": "দোকানে এখন নাঈম চা বানায়",
+      "sourceAnchor": "“স্কুল ছুটির পর আমি মিঠুর সাথে দোকানে গেলাম। দোকানে নাঈম চা বানাইতেছে। রেহানা খালা বসে হিসাব লিখতেছেন।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_086",
+      "title": "স্কুল শেষে পাশে বসে হিসাব",
+      "sourceAnchor": "“মিঠু দোকানের পাশে একটা ছোট টুলে বই খুলে বসলো… স্কুল থেইকা আইসা একটু হিসাব করি। আম্মার পাশে বসি।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_087",
+      "title": "নতুন হিসাবের খাতা",
+      "sourceAnchor": "“দোকানের বিক্রি। নাঈমের মজুরি। দুধের খরচ। বিস্কুটের খরচ। সবশেষে লেখা, আম্মার স্যান্ডেল।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_088",
+      "title": "“এইবার কিনছিস?” / “হ, গত হাটবারে কিনছি”",
+      "sourceAnchor": "“আমি হাসলাম… এইবার কিনছিস? মিঠু কইলো, হ। গত হাটবারে কিনছি।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_089",
+      "title": "খাতার প্রথম পাতায় অঙ্গীকার",
+      "sourceAnchor": "“সেই খাতার প্রথম পাতায় আরেকটা কথা লেখা ছিল… আম্মা আর ভোর চারটায় উঠবো না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_090",
+      "title": "ক্লাস সেভেন, নতুন ছাত্র সুমন",
+      "sourceAnchor": "“পরের বছর মিঠু ক্লাস সেভেনে উঠলো। তার ক্লাসে নতুন একটা ছেলে ভর্তি হইলো। নাম সুমন।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_091",
+      "title": "সুমনের দেরি, দরজায় স্যার",
+      "sourceAnchor": "“সুমন প্রায় প্রতিদিন দেরি কইরা আসতো। একদিন স্যার দরজার সামনে দাঁড় করাইয়া জিজ্ঞাসা করলেন, আবার দেরি কেন?”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_092",
+      "title": "সুমনের নীরবতা",
+      "sourceAnchor": "“সুমন কিছু কইতে পারতেছিল না। মাথা নিচু।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_093",
+      "title": "মিঠু বেঞ্চ থেকে উঠে দাঁড়ায়",
+      "sourceAnchor": "“স্যার বকা দিতে যাইতেছিলেন। ঠিক তখন মিঠু বেঞ্চ থেইকা উঠে দাঁড়াইলো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_094",
+      "title": "“আগে জিজ্ঞাসা করেন, ওর সকালটা কেমন কাটে”",
+      "sourceAnchor": "“কইলো, স্যার, আগে জিজ্ঞাসা করেন, ওর সকালটা কেমন কাটে। ক্লাসের সবাই চুপ।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_095",
+      "title": "স্যার সুমনকে পাশে বসান",
+      "sourceAnchor": "“স্যার মিঠুর দিকে তাকাইলেন। তারপর সুমনরে পাশে বসাইয়া জিজ্ঞাসা করলেন, কি হইছে বাবা?”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_096",
+      "title": "মিঠু আবার অংক করতে থাকে",
+      "sourceAnchor": "“মিঠু আর কিছু কইলো না। খাতা খুলে অংক করতে লাগলো।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_097",
+      "title": "narrator বুঝতে পারে জীবনের হিসাব",
+      "sourceAnchor": "“আমি জানি না সুমনের সমস্যা কী আছিল… মিঠুরে শুধু স্কুলের সময় শিখায় নাই। জীবনের কিছু হিসাবও শিখাইছে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_098",
+      "title": "এখন ঘণ্টার আগেই মিঠু ক্লাসে",
+      "sourceAnchor": "“এখনো সকাল নয়টায় আমাগো স্কুলের ঘণ্টা বাজে। মিঠু সবার আগে ক্লাসে ঢোকে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_099",
+      "title": "স্কুলের পরও দোকান, কিন্তু ভোরে নয়",
+      "sourceAnchor": "“মাঝে মাঝে তার শার্টে চায়ের হালকা গন্ধ থাকে… সে এখনো মায়ের দোকানে যায়। তবে স্কুলের আগে না। স্কুল শেষে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_100",
+      "title": "দেনা ও কষ্ট পুরো শেষ হয়নি",
+      "sourceAnchor": "“রেহানা খালা এখনো দোকান চালান। সব দেনা শোধ হয় নাই। সংসারের কষ্টও শেষ হয় নাই।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_101",
+      "title": "লাল কালি আর পড়ে না",
+      "sourceAnchor": "“কিন্তু মিঠুর নামের পাশে হাজিরার খাতায় আর লাল কালি পড়ে না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_102",
+      "title": "আগে ঘণ্টার পর, এখন ঘণ্টার আগে",
+      "sourceAnchor": "“আগে ঘণ্টা বাজার পর মিঠু স্কুলে ঢুকতো। এখন ঘণ্টা বাজার আগেই তার জায়গায় বসে থাকে।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_103",
+      "title": "মানুষের সকাল না জেনে বিচার",
+      "sourceAnchor": "“আমরা অনেক সময় দেরি করে আসা মানুষরে অলস ভাবি। কিন্তু কখনো জিজ্ঞাসা করি না, ওই মানুষটা সকাল থেইকা কয়টা দায়িত্ব পালন কইরা আমাদের সামনে আসছে?”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_104",
+      "title": "শিশুর হাতে বই, সংসারের পুরো হিসাব নয়",
+      "sourceAnchor": "“একটা শিশুর হাতে বই থাকার কথা। সংসারের পুরো হিসাবের খাতা না।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    },
+    {
+      "shotId": "SHOT_105",
+      "title": "শেষ প্রশ্ন ও দর্শকের সঙ্গে সম্পর্ক",
+      "sourceAnchor": "“আপনার স্কুলে কি এমন কোনো মিঠু আছিল… কমেন্টে লিখেন।”",
+      "startFrame": null,
+      "endFrameExclusive": null,
+      "audioStartSeconds": null,
+      "audioEndSeconds": null,
+      "status": "UNALIGNED_SOURCE_PROPOSAL"
+    }
+  ]
+}

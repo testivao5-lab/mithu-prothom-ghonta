@@ -1,0 +1,17 @@
+media/
+results/
+.cache/
+.local/
+__pycache__/
+*.wav
+*.mp4
+.env
+.env.*
+node_modules/
+research/private-reference-cache/
+research/round2/
+research/reference_review.html
+
+out/
+dist/
+build/

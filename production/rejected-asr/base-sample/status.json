@@ -1,0 +1,29 @@
+{
+  "state": "sample_completed_unverified",
+  "model": "Systran/faster-whisper-base",
+  "language": "bn",
+  "device": "cpu",
+  "compute_type": "int8",
+  "cpu_threads": 2,
+  "beam_size": 3,
+  "word_timestamps": true,
+  "method": "chunked Whisper ASR, NOT transcript forced alignment",
+  "verification": "UNVERIFIED_MACHINE_OUTPUT",
+  "started_at": 1796063438.5992136,
+  "chunk_seconds": 60,
+  "overlap_seconds": 4,
+  "previous_attempts": [
+    "small: PyAV metadata_errors incompatible; bypassed using soundfile",
+    "small full-duration: killed exit 137, likely memory limit"
+  ],
+  "limitations": [
+    "Chunk-boundary words may be incomplete, missing or duplicated.",
+    "No speaker diarization or actual listening verification.",
+    "Base model Bengali recognition may be inaccurate."
+  ],
+  "duration": 886.99,
+  "last_chunk_offset": 0.0,
+  "last_audio_end": 60.0,
+  "segments": 18,
+  "elapsed_seconds": 54.316678047180176
+}

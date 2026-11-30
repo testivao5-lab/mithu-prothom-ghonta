@@ -1,0 +1,22 @@
+[
+  {
+    "model": "base",
+    "sample_seconds": 60,
+    "segments": 18,
+    "last_hypothesis_end": 59.98,
+    "elapsed_seconds": 54.316678047180176,
+    "bengali_letter_fraction": 0.0,
+    "disposition": "REJECTED_FOR_ALIGNMENT",
+    "reason": "Mixed-script and semantically corrupted transcription; no trustworthy Bengali timing track."
+  },
+  {
+    "model": "small",
+    "sample_seconds": 60,
+    "segments": 17,
+    "last_hypothesis_end": 50.94,
+    "elapsed_seconds": 243.8697476387024,
+    "bengali_letter_fraction": 0.0,
+    "disposition": "REJECTED_FOR_ALIGNMENT",
+    "reason": "Mixed-script and semantically corrupted transcription; no trustworthy Bengali timing track."
+  }
+]

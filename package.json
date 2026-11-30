@@ -1,0 +1,22 @@
+{
+  "name": "mithu-prothom-ghonta",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Infrastructure only; story animation blocked until timing and design approvals",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "check:gates": "node scripts/check-production-gates.mjs"
+  },
+  "dependencies": {
+    "remotion": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.548",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

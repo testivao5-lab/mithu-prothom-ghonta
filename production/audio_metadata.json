@@ -1,0 +1,13 @@
+{
+  "filename": "Generated Audio November 30, 2026 - 12_04PM.wav",
+  "bytes": 42575564,
+  "container": "RIFF WAV",
+  "codec": "PCM signed 16-bit little endian",
+  "sample_rate_hz": 24000,
+  "channels": 1,
+  "bits_per_sample": 16,
+  "samples_per_channel": 21287760,
+  "duration_seconds": 886.99,
+  "sha256": "e59eba178ac928c8ef67c944ea34c8cd94d6baeb60ca8c12848347c90102c42a",
+  "minimum_frames_at_30fps": 26610
+}

@@ -4,13 +4,17 @@ Date: 2026-11-30. Current stage: initial publishable-source backup.
 
 ## Remote verification
 
-Initial publication PENDING; local files are not a verified GitHub backup until push and API/tree checks succeed. This manifest will be updated after actual upload.
+**Initial source backup VERIFIED.** Commit [`486453e6af711c33d33ab512484bebb6e52aafa0`](https://github.com/testivao5-lab/mithu-prothom-ghonta/commit/486453e6af711c33d33ab512484bebb6e52aafa0) and all 43 initial tracked file blobs matched the GitHub API recursive tree. Repository visibility confirmed public.
+
+**Original audio backup VERIFIED.** Release: https://github.com/testivao5-lab/mithu-prothom-ghonta/releases/tag/source-audio . Asset: https://github.com/testivao5-lab/mithu-prothom-ghonta/releases/download/source-audio/original-audio.zip . Public anonymous download succeeded; ZIP size/SHA-256 and original WAV exact filename, size and SHA-256 all matched. See `production/backup_verification.json`. This verification concerns source backup, not audio listening, ASR accuracy or a completed animation.
+
+The status/manifest update containing this record is a subsequent milestone; its remote tree is checked after push. Inventory SHA-256 values describe the current local source set; use Git commit/blob checks for publication verification.
 
 ## Supplied input storage
 
 - Original script and storyboard: `inputs/`, exact original filenames, byte hashes in `production/backup_inventory.json`.
 - All supplied skill revisions: `inputs/skills/`, filenames preserved. Latest: `SKILL_FINAL_GITHUB_AUTOMATION.md`.
-- Original WAV: planned release `source-audio`, asset `original-audio.zip` (ZIP_STORED; unchanged WAV with exact original filename inside). Metadata: `production/source_audio_archive.json`. No audio is in ordinary Git history.
+- Original WAV: verified release `source-audio`, asset `original-audio.zip` (ZIP_STORED; unchanged WAV with exact original filename inside). Metadata: `production/source_audio_archive.json`. No audio is in ordinary Git history.
 - Authentication troubleshooting screenshot `image-1.png`: deliberately excluded; not a production asset and not approved for public publication.
 - Prompt credentials / CLI credential store / auth process logs: NEVER included.
 

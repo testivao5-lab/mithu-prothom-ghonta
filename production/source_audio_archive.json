@@ -6,5 +6,8 @@
   "original_sha256": "e59eba178ac928c8ef67c944ea34c8cd94d6baeb60ca8c12848347c90102c42a",
   "archive_bytes": 42575974,
   "archive_sha256": "1156d93cefbcc95c94ef0b64eafdc8ca170af572f35b1924cc274fea9cb8bf08",
-  "remote_upload": "PENDING"
+  "remote_upload": "VERIFIED",
+  "release_url": "https://github.com/testivao5-lab/mithu-prothom-ghonta/releases/tag/source-audio",
+  "asset_url": "https://github.com/testivao5-lab/mithu-prothom-ghonta/releases/download/source-audio/original-audio.zip",
+  "verification": "anonymous public download and inner WAV exact filename/size/SHA256 matched"
 }

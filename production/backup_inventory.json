@@ -3,287 +3,252 @@
     "path": ".gitignore",
     "bytes": 184,
     "sha256": "86d52813a578a91b72d7a9ec8cd379150b6b34f897415efcdfeb0fb3069df9a4",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "PRODUCTION_PLAN.md",
     "bytes": 3754,
     "sha256": "ce84358bd25a4cbe2efd853da7a65fad6efa1b1796910c051a7499a43bada6db",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "README.md",
     "bytes": 5211,
     "sha256": "6f5550c1618ca50141e5706c28d6e28c049d1f66a5f7d08a3296973705916d0b",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "STATUS.md",
-    "bytes": 2633,
-    "sha256": "d00d510ff6e53f3928791c7c615baff103864945596dfedb0b70121dc39ea88c",
-    "storage": "Git history",
-    "remote_verified": false
+    "bytes": 2802,
+    "sha256": "45067a7dfeb4e79b24a043e9a74b0ec5524c7f80713a2e6687b007e4abcd8213",
+    "storage": "Git history"
   },
   {
     "path": "inputs/skills/SKILL_FINAL_GITHUB_AUTOMATION.md",
     "bytes": 45918,
     "sha256": "3a7e6e7cb20df68266a2a8f7c1bb94456776d18fbe1d679cfdcde45862b03a26",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "inputs/skills/SKILL_UPGRADED (1).md",
     "bytes": 40517,
     "sha256": "8dabf54be8ddb3f8d22e32dfedaa07d0212d5c8550c5add71170a546ffadab3d",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "inputs/skills/SKILL_UPGRADED.md",
     "bytes": 33151,
     "sha256": "36e51f7351c69757b4c65bf564ad0575eb6880418e055f4f893c78f2dbab998a",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "inputs/মিঠু_ফুল_ডিটেইলড_রেমোশন_স্টোরিবোর্ড.md",
     "bytes": 179096,
     "sha256": "65fd85e2f68af98b6dd778d9ae908c945044bbd2e97d492d4de17cccc71d35eb",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "inputs/স্কুলে দেরি করে আসা ছেলেটা অলস ছিল না _ প্রথম ঘণ্টা.md",
     "bytes": 27163,
     "sha256": "88f51b0f75e5bb595c1f68507b26dd3f41557ec0f81194c713359646b89a38a7",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "package-lock.json",
     "bytes": 146036,
     "sha256": "1012e69624372ed22c08be259ff043462c072fbba0a0a7306a9c9e2060a744f4",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "package.json",
     "bytes": 588,
     "sha256": "4e1df37b7749189559b81445ee2cb5c368adf340f44a6445525ca2c7ec075a3b",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/INGESTION_REPORT_INITIAL.md",
     "bytes": 11505,
     "sha256": "760a5eadbe10458de5281b5a9d3f3528de2b4bc35c5cf80fcd474f54c53a2406",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/LOCAL_ASR_REVIEW.md",
     "bytes": 4993,
     "sha256": "a76d98331737ba42f6f52cb2d016b612ad45c0a398aa10961a63c18aa9405fd0",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/audio_analysis.md",
     "bytes": 2431,
     "sha256": "35e25d82a57da3f57a2b2484e7e82cdc1ce9011de73e1ea3cbd9116c2fe67540",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/audio_metadata.json",
     "bytes": 411,
     "sha256": "17188ff190de6aeff17bbb28956e8d76c5009122af9bb67ec84ac04950913c0c",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
+  },
+  {
+    "path": "production/backup_verification.json",
+    "bytes": 783,
+    "sha256": "f90667a978cd1160efff351547eb05161f203b81637a893eefda1b67c52831ad",
+    "storage": "Git history"
   },
   {
     "path": "production/dialogue_map.json",
     "bytes": 15117,
     "sha256": "a975837a5e4fdd4f6da26dedc49f7a575d70cc48d0080bb91e64d049fc73276a",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/gates.json",
     "bytes": 259,
     "sha256": "768d7769ede31f657f00e5c5fdaaa036e816a68ab94c2090650972e0ec6849e2",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/permissions.md",
     "bytes": 1541,
     "sha256": "ec06ee0f8c6789999349ac266cf83aab3adbf11b0c6fb9bfe48e67c12559135c",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/rejected-asr/base-sample/raw_transcript.json",
     "bytes": 27512,
     "sha256": "a9832146cf3aa049aefc6a3555ae5a6e5e29dda53d49ac6d31d1656a19c77fae",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/rejected-asr/base-sample/raw_transcript.srt",
     "bytes": 1730,
     "sha256": "50623167e68c256358a28bcea50c9f3f37d2bcc1ab859a5ef186cdd2d176ed1d",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/rejected-asr/base-sample/status.json",
     "bytes": 931,
     "sha256": "7cecf8873e52391e2a22efbf5d222a4fc2e33ef12fd9b3093e02c0e75d922eca",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/rejected-asr/small-sample/raw_transcript.json",
     "bytes": 17702,
     "sha256": "d824fad82923c408863fe6c17a4e852367c3519903db40bec4c82be253900b3d",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/rejected-asr/small-sample/raw_transcript.srt",
     "bytes": 1550,
     "sha256": "ec3b9fcf925fa8e7b7e7971fcd4a175e324746f822022175be7962fae508c427",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/rejected-asr/small-sample/status.json",
     "bytes": 932,
     "sha256": "68c854218b047429f66a8a7409e6b0d15233dee9b82bb30eb68219177a22b910",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/rejected-asr/validation.json",
     "bytes": 686,
     "sha256": "c75907d4ac6fc2c5b8fe8edf0a13661a143785446f2b1166f6d8e315e18c7c84",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/sentence_times.json",
     "bytes": 159,
     "sha256": "17c07f76325370db0e077cba68bbfe4fbaf9eb1d4e9688711f4c07519f0a0979",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/shot_timing.json",
     "bytes": 54634,
     "sha256": "e4ad0b734c04b55d648931d74a57b55d0b46c5d003e6d1865ccf6b0d6de1ceaa",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/signal_qa.json",
     "bytes": 33048,
     "sha256": "1c4a48010767cd89265a79d2aca481c44b06d94dc631d5caac687d0fe373380f",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "production/source_audio_archive.json",
-    "bytes": 416,
-    "sha256": "9b6cba543ec7f006d3ea8e06f6cc0fc0578cb43589a0e63d3d415a7b64cb4d45",
-    "storage": "Git history",
-    "remote_verified": false
+    "bytes": 735,
+    "sha256": "fd7e41a351598de32e30b1d089f5c5004e478277528b52ff5710bd40dbe547ae",
+    "storage": "Git history"
   },
   {
     "path": "production/transcript.md",
     "bytes": 27349,
     "sha256": "5815d233b07af50494193f8c18b2532d04981f32a6fb2fa390927fb7a499a5a2",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "requirements-asr.txt",
     "bytes": 120,
     "sha256": "e032a37c9100465a6cfc0963c9d886367efc6480abbfcf2e217e77bd76805bd8",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "research/reference_sources.json",
     "bytes": 16139,
     "sha256": "93d097e9a4331483b93ff7ca8f3549acdc1a40ff41234e56480dfc7dc752e119",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "research/visual_research.md",
     "bytes": 10866,
     "sha256": "652b1b03af2ffe0db981b9e0ef64df39c60c1d460701c3e88e8da690c142a2d6",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "scripts/check-production-gates.mjs",
     "bytes": 467,
     "sha256": "33933c80f0face13ca2ebd10a6880aa4a3a6af5de842a9ce4dd5b412d05b63ae",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "scripts/collect_documentary_refs.py",
     "bytes": 5145,
     "sha256": "93a99dbd352e702350a0ec7df03f0b1556a3d5dcf59a287e5ba60d50a73b032b",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "scripts/local_asr_attempt.py",
     "bytes": 3838,
     "sha256": "dfade75a240082944a30b236a650d52f9d1b21af1c5c392e29840ef056e3519b",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "scripts/remote_asr.py",
     "bytes": 4180,
     "sha256": "1ee8107d23e0f40bbf42591263ceb53a1c84552a7f7566f441038b3a3425ce2f",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "src/Root.tsx",
     "bytes": 689,
     "sha256": "15bb902f6c7b1ce90b3b093f77eb83a58552fa87b3ac1de7a218b4cdf5b56fce",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "src/index.ts",
     "bytes": 88,
     "sha256": "2e0e358282a1b998a65387c653b97c2bb2eb7aae94cf200fc0b8d919f7be73a6",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "tsconfig.json",
     "bytes": 284,
     "sha256": "f713c4e36d59a4d78e3d2d9e97f7c8036e5abefbd5e12527558065e2394a62c7",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   },
   {
     "path": "workflow-templates/audio-analysis.yml",
     "bytes": 2386,
     "sha256": "a62d97ade4b039fcdad8094753ce1046eafd809b221a3dcfb683e65b9203c3b1",
-    "storage": "Git history",
-    "remote_verified": false
+    "storage": "Git history"
   }
 ]

@@ -1,0 +1,13 @@
+{
+  "release_url": "https://github.com/testivao5-lab/mithu-prothom-ghonta/releases/tag/source-audio",
+  "asset_url": "https://github.com/testivao5-lab/mithu-prothom-ghonta/releases/download/source-audio/original-audio.zip",
+  "asset_bytes": 42575974,
+  "archive_sha256": "1156d93cefbcc95c94ef0b64eafdc8ca170af572f35b1924cc274fea9cb8bf08",
+  "verification": "anonymous public download and inner WAV exact filename/size/SHA256 matched",
+  "source_commit": "486453e6af711c33d33ab512484bebb6e52aafa0",
+  "initial_remote_file_count": 43,
+  "remote_git_blob_check": "Every tracked path in initial source commit matched GitHub recursive tree blob SHA",
+  "repository_visibility": "public",
+  "workflow_runs": 0,
+  "workflow_status": "inactive template; current OAuth lacks workflow scope"
+}

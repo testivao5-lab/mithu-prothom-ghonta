@@ -21,7 +21,7 @@
 
 ## Pending
 
-1. Durable source/doc/audio backup verification (see manifest for actual state).
+1. Initial 43-file source/doc/code backup verified at `486453e6af711c33d33ab512484bebb6e52aafa0`; original audio release upload and anonymous download/inner SHA-256 verification also completed. Manifest/status update is backed up in the next commit.
 2. Workflow-write authentication through a safe executable credential path.
 3. Stronger remote Bengali ASR first-minute test, then full audio if suitable; script comparison and listening/alignment review.
 4. Sequential Bengali-search/inspect → English-search/inspect per important category; normally 8–12 useful photographs (12–20+ for complex categories), actual source-photo detail inspection.

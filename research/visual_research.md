@@ -71,3 +71,8 @@ Date: 2026-11-30. **Research only — not a character/environment approval pack.
 - `round2/documentary/board-1.jpg`, `board-2.jpg` — contact sheets.
 - `round2/documentary/manifest.json` — per-image provenance and restrictions.
 - `round2/english-candidates-{1,2}.jpg`, `candidates-extra-{1,2}.jpg` — uncurated candidate audits, not approved design evidence.
+
+
+## 2026-11-30 — category milestone 02
+
+See [TEA_STALL_RESEARCH.md](TEA_STALL_RESEARCH.md) and [tea_stall_sources.json](tea_stall_sources.json). Sequential Bengali query/inspection followed by separate English query/inspection completed for tea-stall operational reference pool. Twelve source photos individually inspected; 9 useful, 2 comparison-only, 1 reject. Three useful photos revisit earlier board images and are not new distinct images. This does NOT complete tin-roof exterior, bench/jar detail, cast/clothing or other categories; no design/animation approval. Photo review HTML/contact sheets remain private and are not in this repo.

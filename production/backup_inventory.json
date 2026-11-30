@@ -19,8 +19,8 @@
   },
   {
     "path": "STATUS.md",
-    "bytes": 2802,
-    "sha256": "45067a7dfeb4e79b24a043e9a74b0ec5524c7f80713a2e6687b007e4abcd8213",
+    "bytes": 3234,
+    "sha256": "2d9f936ffae731b0cb7cfb6341142b605d63cfe87b6083f5c6415fa1415c22e5",
     "storage": "Git history"
   },
   {
@@ -192,15 +192,27 @@
     "storage": "Git history"
   },
   {
+    "path": "research/TEA_STALL_RESEARCH.md",
+    "bytes": 8578,
+    "sha256": "1f8e85a077dfc2c32b1da4301ad45f1c3ceefd7fb31a0465762d105f0290a48e",
+    "storage": "Git history"
+  },
+  {
     "path": "research/reference_sources.json",
     "bytes": 16139,
     "sha256": "93d097e9a4331483b93ff7ca8f3549acdc1a40ff41234e56480dfc7dc752e119",
     "storage": "Git history"
   },
   {
+    "path": "research/tea_stall_sources.json",
+    "bytes": 18816,
+    "sha256": "a0e1ea004f67339d48301b65b5d0907312a68a10ef80f7b40929e8c31fb8d6c1",
+    "storage": "Git history"
+  },
+  {
     "path": "research/visual_research.md",
-    "bytes": 10866,
-    "sha256": "652b1b03af2ffe0db981b9e0ef64df39c60c1d460701c3e88e8da690c142a2d6",
+    "bytes": 11513,
+    "sha256": "3dc39272f34e4f4efa1a27bb23cfa5ea095a1d746d50ca79f32d1f96e5dbfee4",
     "storage": "Git history"
   },
   {

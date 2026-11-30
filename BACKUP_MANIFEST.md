@@ -36,3 +36,8 @@ Official GitHub documentation checked 2026-11-30: ordinary Git files over 100 Mi
 
 - https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github
 - https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases
+
+
+## Research milestone 02 additions
+
+`research/TEA_STALL_RESEARCH.md` and `research/tea_stall_sources.json` document the 12-photo review (9 useful operational references, 3 comparison/reject), exact bilingual search order, creators, source URLs, photograph byte checksums, per-image supported detail and limitations. Only metadata and observations are published. The private photo HTML/cache/contact sheets are intentionally excluded, including CC/GFDL photos (no redistribution at this milestone). The research notes cannot be treated as approval or proof of full category/location/cast coverage. Remote commit/file-tree verification is performed after this push.

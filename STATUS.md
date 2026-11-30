@@ -29,3 +29,8 @@
 6. Remotion infrastructure, locked dependencies, validated remote previews and motion QA, then full render and delivery.
 
 No animation approval or final completion is inferred from authentication, backup or static code checks.
+
+
+## Research milestone 02
+
+Tea-stall operations pool expanded to 12 individually inspected source photos: 9 useful and 3 comparison/reject. Useful count includes 3 individually re-examined earlier photos, not duplicate new references. Source metadata/rights/observations backed up without photos. Full fixed-stall exterior and bench/glass jar/cast/clothing research still pending. No new device-auth session or remote job started.
